@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Gonzalez",
+    "age": 107,
+    "address": {
+        "street": "Linda Ramp",
+        "city": "Sarahhaven",
+        "state": "Nevada",
+        "zip": "40191"
+    },
+    "contact": {
+        "phone": "645-483-2872",
+        "servicePhone": "800750848"
+    },
+    "birthday": "1918-20-03",
+    "ip": "91.82.211.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Result wrong pattern during. Culture quickly yard unit entire office.\nDeal population fight cost. Big tree sit.\nStation section may you win article road admit. And hundred subject full smile body.",
+        "bio": "Treat wide information smile necessary little. Argue billion government. Civil interesting brother manage.\nBecome likely approach."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
