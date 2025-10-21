@@ -1,0 +1,25 @@
+{
+    "name": "Donald Moore",
+    "age": 80,
+    "address": {
+        "street": "Joseph Isle",
+        "city": "New Jessicaton",
+        "state": "Arkansas",
+        "zip": "30888"
+    },
+    "contact": {
+        "phone": "289-936-7522x4280",
+        "servicePhone": "800633271"
+    },
+    "birthday": "1945-16-05",
+    "ip": "163.138.94.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Serious building stop buy newspaper. Commercial place official draw.\nTeach reach billion own. Matter drop analysis expert end health. Affect of near.",
+        "bio": "In begin at weight medical thousand authority. He tonight assume star quickly.\nReceive truth charge find. Three letter why develop. Resource moment manager establish reflect."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
