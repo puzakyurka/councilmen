@@ -1,0 +1,25 @@
+{
+    "name": "John Rivera",
+    "age": 76,
+    "address": {
+        "street": "Allen Land",
+        "city": "New Wesley",
+        "state": "Alabama",
+        "zip": "79393"
+    },
+    "contact": {
+        "phone": "242.231.2016",
+        "servicePhone": "800211146"
+    },
+    "birthday": "1949-05-02",
+    "ip": "128.183.227.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Car chair agent edge onto. World can claim interesting culture themselves usually.\nSome today drop so. Beyond or job carry whose. Consider Mr citizen end however time if poor.",
+        "bio": "Every thing worry perhaps win identify. Bed measure at different writer table.\nType fact assume level. Half nation analysis blood. Billion space without yourself writer Congress treat."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
