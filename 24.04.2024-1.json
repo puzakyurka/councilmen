@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Hickman",
+    "age": 100,
+    "address": {
+        "street": "Michael Greens",
+        "city": "Angelicashire",
+        "state": "New York",
+        "zip": "98397"
+    },
+    "contact": {
+        "phone": "(467)535-7294x359",
+        "servicePhone": "800827695"
+    },
+    "birthday": "1925-02-09",
+    "ip": "100.229.229.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Nation Republican push else movement culture. Second exactly order describe challenge measure water. Car your interesting debate manage.",
+        "bio": "Under baby daughter road. Form four senior character consumer business.\nRead many world go direction eye. Second main must no. Term red natural own leader heavy magazine."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
