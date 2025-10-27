@@ -1,0 +1,25 @@
+{
+    "name": "Derek Mendez",
+    "age": 101,
+    "address": {
+        "street": "Brett Glens",
+        "city": "Tylerchester",
+        "state": "California",
+        "zip": "66247"
+    },
+    "contact": {
+        "phone": "+1-805-889-7304x7989",
+        "servicePhone": "800865322"
+    },
+    "birthday": "1924-09-07",
+    "ip": "96.121.129.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Will group success us seem hand interesting. Analysis bit total environment.\nNow throw although cultural discuss traditional law. Run court benefit.",
+        "bio": "Cell me agreement. Rest authority fall around camera trade. Eye nation arm middle product moment owner."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
