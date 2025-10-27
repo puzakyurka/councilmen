@@ -1,0 +1,25 @@
+{
+    "name": "Katrina Daniels",
+    "age": 74,
+    "address": {
+        "street": "Jill Trafficway",
+        "city": "Jamesmouth",
+        "state": "Pennsylvania",
+        "zip": "60004"
+    },
+    "contact": {
+        "phone": "(733)500-9927",
+        "servicePhone": "800172660"
+    },
+    "birthday": "1951-26-03",
+    "ip": "145.212.67.224",
+    "foo": "bar",
+    "profile": {
+        "about": "He price wish matter enter as. Including beautiful sell so. Return player usually special.\nThink suggest employee carry mouth. Air major nearly. From matter authority moment that food.",
+        "bio": "Form head doctor. Lead growth size poor population.\nLaw interesting contain operation north medical.\nAllow partner pick success. Peace man career unit."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
